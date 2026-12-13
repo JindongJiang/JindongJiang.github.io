@@ -538,10 +538,9 @@
             <hr />
             <h3 id="news">News</h3>
             <ul id="recent-news">
-                <li data-date="2026-12"><em>Dec 2026: </em>We released <a
-                    href="https://github.com/NVlabs/SoloSpec">SoloSpec</a>, which lets a pretrained language
-                    model draft tokens in parallel and verify them with the same base model, without a separate
-                    drafter. <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec">Nemotron adapter</a>
+                <li data-date="2026-12"><em>Dec 2026: </em>We propose <a
+                    href="https://nvlabs.github.io/SoloSpec/">SoloSpec</a>, which lets an LLM draft for itself, accept more tokens
+                    per verification, and achieve the highest decoding throughput in our batch-size-one benchmarks.
                 </li>
                 <li data-date="2026-11"><em>Nov 2026: </em>We introduced <a
                     href="https://nvlabs.github.io/deep-personalization/">Deep Personalization</a>, enabling
@@ -727,6 +726,17 @@
                         <li class="publication-card">
                             <div class="publication-year">2026</div>
                             <div>
+                                <p class="publication-title"><a href="https://nvlabs.github.io/SoloSpec/downloads/SoloSpec.pdf">SoloSpec: Turning Any LLM into Its Own Diffusion Drafter</a></p>
+                                <p class="publication-authors">Pavlo Molchanov&dagger;, Ali Taghibakhshi&dagger;, Gongfan Fang&dagger;, Yonggan Fu&dagger;, Shih-Yang Liu&dagger;, <span class="me">Jindong Jiang&dagger;</span>, Lexington Whalen, Ruisi Cai, Marianne Arriola, Pin-Jui Ku, Hao Guo, Chenhan Yu, Nicolai Oswald, Andrii Skliar, Jan Kautz</p>
+                                <div class="publication-meta">
+                                    <span class="venue">Technical report 2026</span>
+                                    <span class="publication-links"><a href="https://nvlabs.github.io/SoloSpec/downloads/SoloSpec.pdf">paper</a><a href="https://nvlabs.github.io/SoloSpec/">project</a><a href="https://github.com/NVlabs/SoloSpec">code</a></span>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="publication-card">
+                            <div class="publication-year">2026</div>
+                            <div>
                                 <p class="publication-title"><a href="https://arxiv.org/abs/2610.11291">When Do We Need On-Policy Distillation? Distilling on Offline Student Rollouts Is Often Better</a></p>
                                 <p class="publication-authors">Siyan Zhao, Yonggan Fu, <span class="me">Jindong Jiang</span>, Shih-Yang Liu, Song Bian, Byung-Kwan Lee, Sharath Turuvekere Sreenivas, Wenliang Dai, Hanrong Ye, Aditya Grover, Pavlo Molchanov</p>
                                 <div class="publication-meta">
@@ -881,7 +891,7 @@
                     <ul class="publication-list"></ul>
                 </section>
 
-                <p class="publication-note">* Equal contribution</p>
+                <p class="publication-note">* Equal contribution &middot; &dagger; SoloSpec core contributors</p>
             </section>
             <hr />
             <!-- <h3>My Name</h3>
@@ -920,6 +930,7 @@
         const yearList = yearView.querySelector(".publication-list");
 
         const publicationDates = new Map([
+            ["SoloSpec: Turning Any LLM into Its Own Diffusion Drafter", "2026-12-06"],
             ["Deep Personalization: Continuous Context Observation for Local Proactive Agents", "2026-11-10"],
             ["You don't need long context", "2026-11-03"],
             ["AgentBaton: Efficient Model Collaboration in Agentic Tasks", "2026-10-25"],
